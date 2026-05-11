@@ -24,6 +24,6 @@ print(resultado)  # 15
 python -m pytest
 ```
 
-## Requisistos
+## Requisitos
 
 - Python 3.8+
